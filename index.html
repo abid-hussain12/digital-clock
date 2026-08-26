@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <h1 class="animate__animated animate__pulse animate__infinite">
+      Digital Clock
+    </h1>
+    <div class="digital-clock">
+      <div class="day">
+        <span id="dd">Saturday</span>
+      </div>
+      <div class="time">
+        <div class="left">
+          <span id="hours">00</span>
+        </div>
+        <div class="right">
+          <div class="rightTop">
+            <span id="dots">:</span>
+            <span id="minutes">00</span>
+          </div>
+          <div class="rightBottom">
+            <span id="seconds">00</span>
+            <span id="ampm">PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="date">
+        <span id="ddmmyy">April 2,2026</span>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
